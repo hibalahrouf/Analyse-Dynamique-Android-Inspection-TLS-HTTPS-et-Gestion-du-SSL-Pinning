@@ -25,7 +25,7 @@ Pour capturer les requêtes, nous configurons un proxy sur le PC hôte capable d
 
 | Configuration du Listener | Importation du certificat CA |
 | :---: | :---: |
-| ![Proxy Burp Suite](./lab15/2.png) | ![Certificats de confiance](file:///c:/Users/pc/OneDrive/Desktop/lab15/5.png) |
+| ![Proxy Burp Suite](./lab15/2.png) | ![Certificats de confiance](./lab15/5.png) |
 | ![Détails du Binding](./lab15/4.png) | |
 
 ## 3. Paramétrage réseau de l'appareil Android
